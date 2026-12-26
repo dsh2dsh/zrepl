@@ -4,16 +4,16 @@ go 1.27
 
 require (
 	charm.land/bubbles/v2 v2.2.2
-	charm.land/bubbletea/v2 v2.3.0
+	charm.land/bubbletea/v2 v2.4.1
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/caarlos0/env/v11 v11.4.2
-	github.com/creasty/defaults v1.11.0
+	github.com/creasty/defaults v1.11.1
 	github.com/dsh2dsh/cron/v3 v3.0.3
 	github.com/dsh2dsh/go-monitoringplugin/v2 v2.0.1
 	github.com/fatih/color v1.19.0
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/klauspost/compress v1.21.0
-	github.com/montanaflynn/stats v0.15.0
+	github.com/montanaflynn/stats v0.16.1
 	github.com/muesli/reflow v0.3.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/sahilm/fuzzy v0.1.3
