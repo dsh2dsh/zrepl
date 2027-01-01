@@ -96,6 +96,7 @@ Ops Runbooks
 .. toctree::
 
    usage/runbooks/migrating_sending_side_to_new_zpool.rst
+   usage/runbooks/single_file_recovery.rst
 
 
 .. _usage-platform-tests:
